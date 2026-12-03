@@ -1,0 +1,65 @@
+   1 | use std::io::{self, Read as _};
+     = type "use"  class "std"  class "io"  type "self"  class "Read"  type "as"  class "_"
+   2 | use std::fs;
+     = type "use"  class "std"  class "fs"
+   3 | use crate::point::Point;
+     = type "use"  type "crate"  class "point"  class "Point"
+   4 | 
+   5 | mod point;
+     = type "mod"  class "point"
+   6 | 
+   7 | const MAX_LEN: usize = 16;
+     = type "const"  property "MAX_LEN"  class "usize"  number "16"
+   8 | static mut COUNT: u32 = 0;
+     = type "static"  type "mut"  property "COUNT"  class "u32"  number "0"
+   9 | 
+  10 | #[cfg(test)]
+     = macro "cfg"  property "test"
+  11 | #[derive(Debug, PartialEq)]
+     = macro "derive"  class "Debug"  class "PartialEq"
+  12 | enum Shape<'a> {
+     = type "enum"  class "Shape"  type "'"  type "a"
+  13 |     Circle { r: f64 },
+     = class "Circle"  property "r"  class "f64"
+  14 |     Named(&'a str),
+     = class "Named"  type "'"  type "a"  class "str"
+  15 |     Empty,
+     = class "Empty"
+  16 | }
+  17 | 
+  18 | macro_rules! twice {
+     = type "macro_rules!"  macro "twice"
+  19 |     ($e:expr) => { $e * 2 };
+     = property "$e"  class "expr"  property "$e"  number "2"
+  20 | }
+  21 | 
+  22 | fn read(path: &str) -> io::Result<String> {
+     = type "fn"  function "read"  property "path"  class "str"  class "io"  class "Result"  class "String"
+  23 |     let text = fs::read_to_string(path)?;
+     = type "let"  property "text"  class "fs"  function "read_to_string"  property "path"  keyword "?"
+  24 |     let shape = Shape::Named(&text);
+     = type "let"  property "shape"  class "Shape"  class "Named"  property "text"
+  25 |     match shape {
+     = keyword "match"  property "shape"
+  26 |         Shape::Circle { r } if r > 0.0 => return Ok(String::new()),
+     = class "Shape"  class "Circle"  property "r"  keyword "if"  property "r"  number "0.0"  keyword "return"  class "Ok"  class "String"  function "new"
+  27 |         Shape::Named(name) => println!("{name}"),
+     = class "Shape"  class "Named"  property "name"  macro "println"  macro "!"  string "\"{name}\""
+  28 |         _ => {}
+  29 |     }
+  30 |     'outer: loop {
+     = type "'"  type "outer"  keyword "loop"
+  31 |         break 'outer;
+     = keyword "break"  type "'"  type "outer"
+  32 |     }
+  33 |     let p = Point::default();
+     = type "let"  property "p"  class "Point"  function "default"
+  34 |     let add = |a: i32, b| a + b;
+     = type "let"  property "add"  property "a"  class "i32"  property "b"  property "a"  property "b"
+  35 |     let v: Vec<u8> = Vec::with_capacity(MAX_LEN);
+     = type "let"  property "v"  class "Vec"  class "u8"  class "Vec"  function "with_capacity"  property "MAX_LEN"
+  36 |     Some(twice!(add(1, 2))).map(|n| n.max(0));
+     = class "Some"  macro "twice"  macro "!"  property "add"  number "1"  number "2"  function "map"  property "n"  property "n"  function "max"  number "0"
+  37 |     Ok(text.trim().to_owned() + &p.x.to_string() + if v.is_empty() { "" } else { "!" } + &format!("{}", true))
+     = class "Ok"  property "text"  function "trim"  function "to_owned"  property "p"  property "x"  function "to_string"  keyword "if"  property "v"  function "is_empty"  string "\"\""  keyword "else"  string "\"!\""  macro "format"  macro "!"  string "\"{}\""  type "true"
+  38 | }
