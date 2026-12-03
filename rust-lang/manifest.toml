@@ -1,8 +1,8 @@
 [extension]
 id = "unicorns.rust-lang"
 name = "Rust"
-version = "0.3.2"
-description = "Rust language support — syntax highlighting, hover docs, rust-analyzer LSP, lldb-dap debugger"
+version = "0.4.0"
+description = "Rust language support — syntax highlighting, rust-analyzer LSP (diagnostics, quick fixes, auto-import), lldb-dap debugger"
 author = "Writing Unicorns"
 repository = ""
 documentation = "https://doc.rust-lang.org/book/"
@@ -14,6 +14,11 @@ languages = ["rs"]
 # added (Coding Unicorns 0.15.0+).
 lsp_server = "${serverDir}/rust-analyzer"
 lsp_args = []
+# rust-analyzer settings. The experimental diagnostics flag a name that is
+# not in scope (a missing `use`) while typing; `cargo check` runs on each save
+# for the compiler's errors and warnings (`unused`, E0433…), with clippy's
+# lints and help when clippy is installed (`rustup component add clippy`).
+lsp_init_options = { diagnostics = { experimental = { enable = true } }, check = { command = "clippy" } }
 # LSP languageId of extensions whose id differs from the extension.
 language_ids = { rs = "rust" }
 

@@ -3,52 +3,43 @@ use tree_sitter_highlight::{HighlightConfiguration, HighlightEvent, Highlighter}
 
 // ── Highlight name → kind string mapping ─────────────────────────────────────
 
+/// The captures of `queries/highlights.scm`. The IDE's kinds are coloured as
+/// in VS Code's Dark+: `keyword` purple, `type` blue, `class` teal,
+/// `property` light blue, `function` / `macro` yellow.
 const HIGHLIGHT_NAMES: &[&str] = &[
-    "attribute",             // 0  → macro
-    "comment",               // 1  → comment
-    "comment.documentation", // 2  → comment
-    "constant",              // 3  → keyword
-    "constant.builtin",      // 4  → keyword
-    "constructor",           // 5  → type
-    "function",              // 6  → function
-    "function.builtin",      // 7  → function
-    "function.macro",        // 8  → macro
-    "function.method",       // 9  → function
-    "keyword",               // 10 → keyword
-    "keyword.function",      // 11 → keyword
-    "keyword.operator",      // 12 → normal
-    "keyword.return",        // 13 → keyword
-    "keyword.storage",       // 14 → keyword
-    "label",                 // 15 → normal
-    "number",                // 16 → number
-    "operator",              // 17 → normal
-    "property",              // 18 → property
-    "punctuation",           // 19 → normal
-    "punctuation.bracket",   // 20 → normal
-    "punctuation.delimiter", // 21 → normal
-    "string",                // 22 → string
-    "string.escape",         // 23 → string
-    "string.special",        // 24 → string
-    "type",                  // 25 → type
-    "type.builtin",          // 26 → type
-    "variable",              // 27 → normal
-    "variable.builtin",      // 28 → keyword
-    "variable.parameter",    // 29 → normal
+    "attribute",        // 0  → macro
+    "comment",          // 1  → comment
+    "constant",         // 2  → property
+    "constructor",      // 3  → class
+    "function",         // 4  → function
+    "keyword",          // 5  → keyword (control flow)
+    "keyword.storage",  // 6  → type (fn, let, pub, struct…)
+    "macro",            // 7  → macro
+    "namespace",        // 8  → class
+    "number",           // 9  → number
+    "property",         // 10 → property
+    "string",           // 11 → string
+    "type",             // 12 → class
+    "variable",         // 13 → property
+    "variable.builtin", // 14 → type (self, true, 'a)
 ];
 
 fn capture_to_kind(idx: usize) -> &'static str {
     match idx {
-        0 | 8 => "macro",
-        1 | 2 => "comment",
-        3 | 4 | 10 | 11 | 13 | 14 | 28 => "keyword",
-        5 | 25 | 26 => "type",
-        6 | 7 | 9 => "function",
-        16 => "number",
-        18 => "property",
-        22 | 23 | 24 => "string",
+        0 | 7 => "macro",
+        1 => "comment",
+        2 | 10 | 13 => "property",
+        3 | 8 | 12 => "class",
+        4 => "function",
+        5 => "keyword",
+        6 | 14 => "type",
+        9 => "number",
+        11 => "string",
         _ => "normal",
     }
 }
+
+const HIGHLIGHTS_QUERY: &str = include_str!("../queries/highlights.scm");
 
 // ── Tree-sitter config (initialised once) ────────────────────────────────────
 
@@ -56,16 +47,10 @@ static CONFIG: OnceLock<HighlightConfiguration> = OnceLock::new();
 
 fn get_config() -> &'static HighlightConfiguration {
     CONFIG.get_or_init(|| {
-        // The grammar's query paints numbers as `@constant.builtin`, like
-        // `true`: ours, appended, wins (the last pattern for a node does).
-        let query = format!(
-            "{}\n[(integer_literal) (float_literal)] @number\n",
-            tree_sitter_rust::HIGHLIGHTS_QUERY
-        );
         let mut cfg = HighlightConfiguration::new(
             tree_sitter_rust::LANGUAGE.into(),
             "rust",
-            &query,
+            HIGHLIGHTS_QUERY,
             tree_sitter_rust::INJECTIONS_QUERY,
             "",
         )

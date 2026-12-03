@@ -55,6 +55,16 @@ plays the main scene; a `launch.json` entry of type `godot` can set `scene` to `
 (the scene open in Godot) or a `res://` path. Scenes, resources and shaders are only
 highlighted.
 
+`rust-lang` paints Rust in VS Code's Dark+ colours, as rust-analyzer does there
+(`rust-lang/queries/highlights.scm`): `fn` / `let` / `pub` / `use`, `self`, `true` and lifetimes
+blue, control flow (`if`, `match`, `return`, `?`…) purple, types, traits, modules and enum
+variants teal, variables, parameters, fields and constants light blue, functions and macros
+yellow. Its [rust-analyzer](https://rust-analyzer.github.io/) runs with its experimental
+diagnostics, which flag a name used without its `use` while typing, and `cargo clippy` on each
+save (the compiler's errors and warnings, clippy's lints and help; `rustup component add clippy`).
+Ctrl+. on such a name offers *Import `std::collections::HashMap`*, and completing a name not yet
+in scope adds its `use` (both need Coding Unicorns 0.27.0+).
+
 `shared/highlight` (`unicorns-highlight`, not a module) holds the tree-sitter highlighting the
 modules share: a grammar run over a document, and single-file components. `svelte-lang`,
 `spd-lang` (speedster-js uses Svelte's template syntax) and `vue-lang` highlight their markup as HTML, `<script>` as TypeScript, `<style>` as CSS, and template
