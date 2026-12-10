@@ -226,7 +226,7 @@ impl<'a> Paint<'a> {
         self.fill(range.clone(), Kind::Normal);
         let events = HIGHLIGHTER.with(|h| {
             h.borrow_mut()
-                .highlight(config, text.as_bytes(), None, |_| None)
+                .highlight(config, text.as_bytes(), None, None, |_| None)
                 .and_then(|events| events.collect::<Result<Vec<_>, _>>())
                 .unwrap_or_default()
         });

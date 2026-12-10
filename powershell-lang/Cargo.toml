@@ -8,8 +8,8 @@ description = "PowerShell language support module for Writing Unicorns IDE"
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-tree-sitter = "0.25"
-tree-sitter-highlight = "0.25"
+tree-sitter = "0.27"
+tree-sitter-highlight = "0.27"
 tree-sitter-powershell = "0.26"
 
 [dev-dependencies]

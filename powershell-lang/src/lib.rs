@@ -58,7 +58,7 @@ fn document_tokens(source: &str) -> Vec<Vec<(String, &'static str)>> {
 
     let events: Vec<HighlightEvent> = HL.with(|cell| -> Result<Vec<HighlightEvent>, _> {
         let mut hl = cell.borrow_mut();
-        let result = hl.highlight(config, source_bytes, None, |_| None)?
+        let result = hl.highlight(config, source_bytes, None, None, |_| None)?
             .collect::<Result<Vec<_>, _>>();
         result
     })

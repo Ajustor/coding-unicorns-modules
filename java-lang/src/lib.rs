@@ -70,7 +70,7 @@ pub fn tokenize(source: &str) -> Vec<Vec<(String, &'static str)>> {
     let mut lines: Vec<Vec<(String, &'static str)>> = vec![Vec::new(); line_count];
     let events = HIGHLIGHTER.with(|cell| {
         let mut hl = cell.borrow_mut();
-        hl.highlight(config(), source.as_bytes(), None, |_| None)
+        hl.highlight(config(), source.as_bytes(), None, None, |_| None)
             .and_then(|events| events.collect::<Result<Vec<_>, _>>())
     });
     let Ok(events) = events else {
