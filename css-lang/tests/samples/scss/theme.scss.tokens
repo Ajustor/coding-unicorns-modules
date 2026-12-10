@@ -29,7 +29,7 @@
      = property "icon"  keyword "&"  property "margin-left"  number "0.5"  type "em"
   18 | 
   19 |   @each $size in sm, md, lg {
-     = keyword "@each"  property "$size"  keyword "in"  string "sm"  keyword "lg"
+     = keyword "@each"  property "$size"  keyword "in"  string "sm"
   20 |     &--#{$size} { font-size: 1rem; }
      = keyword "&"  property "#{$size"  property "font-size"  number "1"  type "rem"
   21 |   }

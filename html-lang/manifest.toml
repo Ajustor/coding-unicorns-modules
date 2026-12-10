@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.html-lang"
 name = "HTML"
-version = "0.2.2"
+version = "0.2.4"
 description = "HTML language support — syntax highlighting, hover docs, vscode-html-language-server LSP, js-debug debugger"
 author = "Writing Unicorns"
 repository = ""
@@ -38,8 +38,8 @@ file = "${file}"
 binary = "js-debug/src/dapDebugServer.js"
 
 [debugger.download.urls]
-windows-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.0/js-debug-dap-v1.140.0.tar.gz"
-linux-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.0/js-debug-dap-v1.140.0.tar.gz"
-linux-aarch64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.0/js-debug-dap-v1.140.0.tar.gz"
-macos-aarch64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.0/js-debug-dap-v1.140.0.tar.gz"
-macos-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.0/js-debug-dap-v1.140.0.tar.gz"
+windows-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.1/js-debug-dap-v1.140.1.tar.gz"
+linux-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.1/js-debug-dap-v1.140.1.tar.gz"
+linux-aarch64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.1/js-debug-dap-v1.140.1.tar.gz"
+macos-aarch64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.1/js-debug-dap-v1.140.1.tar.gz"
+macos-x86_64 = "https://github.com/microsoft/vscode-js-debug/releases/download/v1.140.1/js-debug-dap-v1.140.1.tar.gz"

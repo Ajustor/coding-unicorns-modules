@@ -1,6 +1,6 @@
 [package]
 name = "json-lang"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "JSON language support module for Writing Unicorns IDE"
 

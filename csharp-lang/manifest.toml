@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.csharp-lang"
 name = "C#"
-version = "0.3.0"
+version = "0.3.2"
 description = "C# language support — syntax highlighting, hover docs, csharp-ls LSP, netcoredbg debugger"
 author = "Writing Unicorns"
 repository = ""

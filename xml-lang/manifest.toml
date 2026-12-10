@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.xml-lang"
 name = "XML"
-version = "0.2.3"
+version = "0.2.4"
 description = "XML language support — syntax highlighting, lemminx LSP"
 author = "Writing Unicorns"
 repository = ""

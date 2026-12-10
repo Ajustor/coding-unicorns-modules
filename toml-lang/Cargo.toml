@@ -1,6 +1,6 @@
 [package]
 name = "toml-lang"
-version = "0.1.2"
+version = "0.1.3"
 edition = "2021"
 description = "TOML language support module for Writing Unicorns IDE"
 
@@ -8,8 +8,8 @@ description = "TOML language support module for Writing Unicorns IDE"
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-tree-sitter = "0.25"
-tree-sitter-highlight = "0.25"
+tree-sitter = "0.27"
+tree-sitter-highlight = "0.27"
 tree-sitter-toml-ng = "0.7"
 
 [dev-dependencies]

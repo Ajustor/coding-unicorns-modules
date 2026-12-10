@@ -5,7 +5,7 @@
    3 |     try {
      = keyword "try"
    4 |         def described = providers.exec {
-     = keyword "def"  property "exec"
+     = keyword "def"  function "exec"
    5 |             commandLine 'git', 'describe', '--tags', '--long', '--match', 'v[0-9]*'
      = function "commandLine"  string "'git'"  string "'describe'"  string "'--tags'"  string "'--long'"  string "'--match'"  string "'v[0-9]*'"
    6 |             ignoreExitValue = true

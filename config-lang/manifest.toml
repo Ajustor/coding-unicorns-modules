@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.config-lang"
 name = "Config files"
-version = "0.1.0"
+version = "0.1.1"
 description = "Configuration file highlighting — INI and its relatives (.ini, .cfg, .desktop, .editorconfig, .gitconfig, .gitmodules, .npmrc), ignore files (.gitignore, .dockerignore, .npmignore…), .gitattributes and .env files"
 author = "Writing Unicorns"
 repository = ""

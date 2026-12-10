@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.markdown-lang"
 name = "Markdown"
-version = "0.1.1"
+version = "0.1.2"
 description = "Markdown (CommonMark + GFM) language support — syntax highlighting (headings, emphasis, code, links, lists, tables, front matter), hover on link references and footnotes, marksman LSP (outline, links and anchors completion, go to definition, broken link diagnostics, rename)"
 author = "Writing Unicorns"
 repository = ""
