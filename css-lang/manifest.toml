@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.css-lang"
 name = "CSS"
-version = "0.1.0"
+version = "0.1.1"
 description = "CSS, SCSS and Less support — syntax highlighting, vscode-css-language-server LSP (completion, hover, color and validation diagnostics)"
 author = "Writing Unicorns"
 repository = ""

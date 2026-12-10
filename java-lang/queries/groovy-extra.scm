@@ -9,8 +9,6 @@
 ; default color instead of the string's.
 (gstring_brace_interpolation) @variable
 
-; Gradle's `implementation group: 'g', name: 'n', version: '1'`: the grammar
-; has no call without parentheses taking named arguments, and reads it as a
-; lone name followed by labels. Color it as the call it is.
-((expression_statement . (identifier) @function .) . (labeled_statement))
-(labeled_statement . (identifier) @property)
+; Gradle's `implementation group: 'g', name: 'n', version: '1'`: the keys of
+; named arguments (the grammar's query leaves them uncolored).
+(named_argument key: (identifier) @property)

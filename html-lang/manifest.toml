@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.html-lang"
 name = "HTML"
-version = "0.2.3"
+version = "0.2.4"
 description = "HTML language support — syntax highlighting, hover docs, vscode-html-language-server LSP, js-debug debugger"
 author = "Writing Unicorns"
 repository = ""

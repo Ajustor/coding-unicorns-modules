@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.rust-lang"
 name = "Rust"
-version = "0.4.0"
+version = "0.4.1"
 description = "Rust language support — syntax highlighting, rust-analyzer LSP (diagnostics, quick fixes, auto-import), lldb-dap debugger"
 author = "Writing Unicorns"
 repository = ""

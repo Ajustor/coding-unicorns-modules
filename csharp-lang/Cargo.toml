@@ -1,6 +1,6 @@
 [package]
 name = "csharp-lang"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2021"
 description = "C# language support module for Writing Unicorns IDE"
 
@@ -10,7 +10,7 @@ crate-type = ["rlib", "cdylib"]
 [dependencies]
 tree-sitter = "0.27"
 tree-sitter-highlight = "0.27"
-tree-sitter-c-sharp = "0.23"
+tree-sitter-c-sharp = "0.24"
 
 [dev-dependencies]
 unicorns-highlight-test = { path = "../shared/highlight-test" }

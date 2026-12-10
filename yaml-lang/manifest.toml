@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.yaml-lang"
 name = "YAML"
-version = "0.1.0"
+version = "0.1.1"
 description = "YAML language support — syntax highlighting, yaml-language-server LSP (validation, completion and hover from JSON schemas: GitHub Actions, Kubernetes, OpenAPI…)"
 author = "Writing Unicorns"
 repository = ""

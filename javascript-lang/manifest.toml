@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.javascript-lang"
 name = "JavaScript"
-version = "0.3.1"
+version = "0.3.2"
 description = "JavaScript language support — syntax highlighting, hover docs, typescript-language-server LSP, js-debug debugger"
 author = "Writing Unicorns"
 repository = ""

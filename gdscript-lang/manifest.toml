@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.gdscript-lang"
 name = "GDScript"
-version = "0.1.0"
+version = "0.1.1"
 description = "Godot support — GDScript, scenes, resources and shaders highlighting; completion, diagnostics and debugging through the Godot editor (open on the project)"
 author = "Writing Unicorns"
 repository = ""

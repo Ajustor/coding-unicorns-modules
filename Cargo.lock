@@ -13,7 +13,7 @@ dependencies = [
 
 [[package]]
 name = "batch-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tree-sitter-batch",
  "tree-sitter-highlight",
@@ -33,7 +33,7 @@ dependencies = [
 
 [[package]]
 name = "config-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tree-sitter-highlight",
  "tree-sitter-ini",
@@ -53,7 +53,7 @@ dependencies = [
 
 [[package]]
 name = "csharp-lang"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "tree-sitter",
  "tree-sitter-c-sharp",
@@ -63,7 +63,7 @@ dependencies = [
 
 [[package]]
 name = "css-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cortexkit-tree-sitter-scss",
  "tree-sitter-css",
@@ -75,9 +75,9 @@ dependencies = [
 
 [[package]]
 name = "dekobon-tree-sitter-groovy"
-version = "0.3.0"
+version = "0.7.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad65fc9637f84f0baf90c88ac337ab068dd7a9260390e473d9496e380685e2d9"
+checksum = "a1ceda7c631cb32508d968507a7416cf3520c57ccdfed6cacc24cbb01a16c293"
 dependencies = [
  "cc",
  "tree-sitter-language",
@@ -85,7 +85,7 @@ dependencies = [
 
 [[package]]
 name = "docker-lang"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "serde_json",
  "unicorns-highlight-test",
@@ -111,7 +111,7 @@ checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 
 [[package]]
 name = "gdscript-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tree-sitter-gdscript",
  "tree-sitter-gdshader",
@@ -123,7 +123,7 @@ dependencies = [
 
 [[package]]
 name = "go-lang"
-version = "0.2.1"
+version = "0.2.2"
 dependencies = [
  "tree-sitter",
  "tree-sitter-go",
@@ -139,7 +139,7 @@ checksum = "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc"
 
 [[package]]
 name = "html-lang"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -166,7 +166,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
 name = "java-lang"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "dekobon-tree-sitter-groovy",
  "tree-sitter",
@@ -180,7 +180,7 @@ dependencies = [
 
 [[package]]
 name = "javascript-lang"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -190,14 +190,14 @@ dependencies = [
 
 [[package]]
 name = "json-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "unicorns-highlight-test",
 ]
 
 [[package]]
 name = "markdown-lang"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "unicorns-highlight-test",
 ]
@@ -210,7 +210,7 @@ checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 
 [[package]]
 name = "powershell-lang"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -229,7 +229,7 @@ dependencies = [
 
 [[package]]
 name = "python-lang"
-version = "0.3.1"
+version = "0.3.2"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -248,7 +248,7 @@ dependencies = [
 
 [[package]]
 name = "react-lang"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -288,7 +288,7 @@ checksum = "d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6"
 
 [[package]]
 name = "rust-lang"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -342,7 +342,7 @@ dependencies = [
 
 [[package]]
 name = "shell-lang"
-version = "0.1.1"
+version = "0.1.2"
 dependencies = [
  "tree-sitter-bash",
  "tree-sitter-highlight",
@@ -358,7 +358,7 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 
 [[package]]
 name = "spd-lang"
-version = "0.2.5"
+version = "0.2.6"
 dependencies = [
  "serde_json",
  "unicorns-highlight",
@@ -367,7 +367,7 @@ dependencies = [
 
 [[package]]
 name = "sql-lang"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "tree-sitter-highlight",
  "tree-sitter-sequel",
@@ -383,7 +383,7 @@ checksum = "2b2231b7c3057d5e4ad0156fb3dc807d900806020c5ffa3ee6ff2c8c76fb8520"
 
 [[package]]
 name = "svelte-lang"
-version = "0.3.4"
+version = "0.3.5"
 dependencies = [
  "unicorns-highlight",
  "unicorns-highlight-test",
@@ -422,7 +422,7 @@ dependencies = [
 
 [[package]]
 name = "toml-lang"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -465,9 +465,9 @@ dependencies = [
 
 [[package]]
 name = "tree-sitter-c-sharp"
-version = "0.23.5"
+version = "0.24.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c1aac67f1ad71de1d6d39708d34811081c26dfa495658de6c14c34200849357c"
+checksum = "54b3cdb7aeae9018e60908aa18937708de29338c83ecf3701de534b23d365c30"
 dependencies = [
  "cc",
  "tree-sitter-language",
@@ -505,9 +505,9 @@ dependencies = [
 
 [[package]]
 name = "tree-sitter-go"
-version = "0.23.4"
+version = "0.25.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b13d476345220dbe600147dd444165c5791bf85ef53e28acbedd46112ee18431"
+checksum = "c8560a4d2f835cc0d4d2c2e03cbd0dde2f6114b43bc491164238d333e28b16ea"
 dependencies = [
  "cc",
  "tree-sitter-language",
@@ -683,7 +683,7 @@ dependencies = [
 
 [[package]]
 name = "typescript-lang"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "tree-sitter",
  "tree-sitter-highlight",
@@ -719,7 +719,7 @@ dependencies = [
 
 [[package]]
 name = "vue-lang"
-version = "0.4.3"
+version = "0.4.4"
 dependencies = [
  "unicorns-highlight",
  "unicorns-highlight-test",
@@ -727,14 +727,14 @@ dependencies = [
 
 [[package]]
 name = "xml-lang"
-version = "0.2.3"
+version = "0.2.4"
 dependencies = [
  "unicorns-highlight-test",
 ]
 
 [[package]]
 name = "yaml-lang"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "tree-sitter-highlight",
  "tree-sitter-yaml",
