@@ -53,7 +53,7 @@ dependencies = [
 
 [[package]]
 name = "csharp-lang"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "tree-sitter",
  "tree-sitter-c-sharp",

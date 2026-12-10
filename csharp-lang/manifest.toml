@@ -1,7 +1,7 @@
 [extension]
 id = "unicorns.csharp-lang"
 name = "C#"
-version = "0.3.2"
+version = "0.3.3"
 description = "C# language support — syntax highlighting, hover docs, csharp-ls LSP, netcoredbg debugger"
 author = "Writing Unicorns"
 repository = ""
@@ -15,9 +15,12 @@ lsp_args = []
 language_ids = { cs = "csharp", csx = "csharp" }
 
 [dependencies]
-# Auto-installed on module install (requires the .NET SDK).
-# Version pinned: the latest csharp-ls package is currently broken on NuGet.
-dotnet = ["csharp-ls@0.16.0"]
+# Auto-installed on module install (requires the .NET 10 SDK).
+# Version pinned: each csharp-ls targets one .NET only (0.17 -> .NET 9,
+# 0.21 -> .NET 10, 0.29 -> .NET 11), and `dotnet tool install` fails with
+# "DotnetToolSettings.xml not found" when that SDK is missing. 0.28.0 is the
+# last one for .NET 10, the LTS.
+dotnet = ["csharp-ls@0.28.0"]
 
 # Debug adapter (DAP over stdio) for `coreclr` launch configurations.
 # netcoredbg is downloaded into the module's folder on first debug session
