@@ -1,6 +1,6 @@
 [package]
 name = "react-lang"
-version = "0.2.1"
+version = "0.2.2"
 edition = "2021"
 description = "React (JSX/TSX) language support module for Writing Unicorns IDE"
 

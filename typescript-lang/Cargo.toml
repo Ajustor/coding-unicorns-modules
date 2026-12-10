@@ -1,6 +1,6 @@
 [package]
 name = "typescript-lang"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2021"
 description = "TypeScript language support module for Writing Unicorns IDE"
 
